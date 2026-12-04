@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "30 March 2026",
+  "updatedAt": "01 April 2026",
   "offers": [
     {
       "provider": "MTN",
@@ -12,7 +12,7 @@
       "validityDays": 1,
       "ussdCode": "*150*1*1*1*1#",
       "apiProductId": null,
-      "verified": false
+      "verified": True
     },
     {
       "provider": "MTN",
