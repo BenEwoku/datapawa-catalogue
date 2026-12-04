@@ -12,7 +12,7 @@
       "validityDays": 1,
       "ussdCode": "*150*1*1*1*1#",
       "apiProductId": null,
-      "verified": True
+      "verified": true
     },
     {
       "provider": "MTN",
