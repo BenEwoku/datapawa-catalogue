@@ -1,6 +1,9 @@
 {
   "version": 1,
   "updatedAt": "03 Dec 2026",
+  "features": {
+    "apiPurchases": false
+  },
   "offers": [
     {
       "provider": "MTN",
